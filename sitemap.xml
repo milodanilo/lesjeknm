@@ -1,5 +1,1304 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lesjeknm.nl/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://lesjeknm.nl/privacy.html</loc><lastmod>2027-01-01</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://lesjeknm.nl/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/oefenvragen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/oefenvragen/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/oefenvragen/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/oefenvragen/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/woordenlijst/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/woordenlijst/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/woordenlijst/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/woordenlijst/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/afkortingen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/afkortingen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/uitleg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/uitleg/schoolsysteem/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/uitleg/uwv-of-gemeente/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/knm-examen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/knm-examen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/oefenvragen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/oefenvragen/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/oefenvragen/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/oefenvragen/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/oefenvragen/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/oefenvragen/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/oefenvragen/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/oefenvragen/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/oefenvragen/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/woordenlijst/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/woordenlijst/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/woordenlijst/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/woordenlijst/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/woordenlijst/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/woordenlijst/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/woordenlijst/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/woordenlijst/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/woordenlijst/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/afkortingen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/afkortingen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/uitleg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/uitleg/schoolsysteem/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/uitleg/uwv-of-gemeente/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/uitleg/huisarts-huisartsenpost-112/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/uitleg/overheid-wie-regelt-wat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/en/knm-examen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/knm-examen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/oefenvragen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/oefenvragen/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/oefenvragen/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/oefenvragen/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/oefenvragen/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/oefenvragen/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/oefenvragen/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/oefenvragen/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/oefenvragen/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/woordenlijst/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/woordenlijst/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/woordenlijst/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/woordenlijst/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/woordenlijst/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/woordenlijst/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/woordenlijst/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/woordenlijst/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/woordenlijst/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/afkortingen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/afkortingen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/uitleg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/uitleg/schoolsysteem/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/uitleg/uwv-of-gemeente/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/uitleg/huisarts-huisartsenpost-112/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/uitleg/overheid-wie-regelt-wat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ar/knm-examen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/knm-examen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/oefenvragen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/oefenvragen/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/oefenvragen/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/oefenvragen/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/oefenvragen/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/oefenvragen/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/oefenvragen/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/oefenvragen/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/oefenvragen/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/woordenlijst/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/woordenlijst/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/woordenlijst/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/woordenlijst/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/woordenlijst/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/woordenlijst/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/woordenlijst/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/woordenlijst/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/woordenlijst/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/afkortingen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/afkortingen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/uitleg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/uitleg/schoolsysteem/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/uitleg/uwv-of-gemeente/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/uitleg/huisarts-huisartsenpost-112/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/uitleg/overheid-wie-regelt-wat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/tr/knm-examen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/knm-examen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/oefenvragen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/oefenvragen/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/oefenvragen/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/oefenvragen/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/oefenvragen/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/oefenvragen/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/oefenvragen/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/oefenvragen/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/oefenvragen/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/oefenvragen/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/oefenvragen/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/woordenlijst/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/woordenlijst/werk-en-inkomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/werk-en-inkomen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/werk-en-inkomen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/woordenlijst/omgangsvormen-waarden-en-normen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/omgangsvormen-waarden-en-normen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/woordenlijst/wonen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/wonen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/wonen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/woordenlijst/gezondheid-en-zorg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/gezondheid-en-zorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/gezondheid-en-zorg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/woordenlijst/geschiedenis-en-aardrijkskunde/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/geschiedenis-en-aardrijkskunde/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/woordenlijst/instanties/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/instanties/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/instanties/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/woordenlijst/staat-en-rechtsstaat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/staat-en-rechtsstaat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/staat-en-rechtsstaat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/woordenlijst/onderwijs-en-opvoeding/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/woordenlijst/onderwijs-en-opvoeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/woordenlijst/onderwijs-en-opvoeding/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/afkortingen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/afkortingen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/afkortingen/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/uitleg/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/uitleg/schoolsysteem/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/schoolsysteem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/schoolsysteem/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/uitleg/uwv-of-gemeente/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/uwv-of-gemeente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/uwv-of-gemeente/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/uitleg/huisarts-huisartsenpost-112/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/huisarts-huisartsenpost-112/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/huisarts-huisartsenpost-112/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/uitleg/overheid-wie-regelt-wat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/uitleg/overheid-wie-regelt-wat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/uitleg/overheid-wie-regelt-wat/"/>
+  </url>
+  <url>
+    <loc>https://lesjeknm.nl/ti/knm-examen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lesjeknm.nl/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lesjeknm.nl/en/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lesjeknm.nl/ar/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lesjeknm.nl/tr/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="ti" href="https://lesjeknm.nl/ti/knm-examen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lesjeknm.nl/knm-examen/"/>
+  </url>
+  <url><loc>https://lesjeknm.nl/privacy.html</loc></url>
 </urlset>
